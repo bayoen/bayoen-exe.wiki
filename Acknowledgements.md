@@ -26,6 +26,7 @@ _Alphabetically, people who advised, tested, gave ideas to bayoen_
 - **Blink** ~ Harddrop in twitch (https://www.twitch.tv/harddrop)
 - **Goldenera** ~ 골뎅이 in twitch (https://www.twitch.tv/goldenera90)
 - **Eat_Free!** ~ Eat_Free in twitch (https://www.twitch.tv/eat_free)
+- **ELMAX3** ~ 엑삼 in twitch (https://www.twitch.tv/elmax3)
 - **HaNeul** ~ HaNeul115 in twitch (https://www.twitch.tv/haneul115)
 - **Irdo** ~ 이르도 in twitch (https://www.twitch.tv/eather123)
 - **mat1** ~ mat1jaczyyy in twitch (https://www.twitch.tv/mat1jaczyyy)
